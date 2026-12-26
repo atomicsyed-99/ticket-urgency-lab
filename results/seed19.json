@@ -1,0 +1,59 @@
+{
+  "seed": 19,
+  "split_sizes": [
+    180,
+    60,
+    60
+  ],
+  "training_prevalence": 0.43333333333333335,
+  "training_loss_start": 0.6931471805599465,
+  "training_loss_end": 0.5589253143538809,
+  "validation_threshold": 0.4,
+  "test_baseline": {
+    "accuracy": 0.65,
+    "precision": 0,
+    "recall": 0.0,
+    "f1": 0,
+    "log_loss": 0.661876432914077,
+    "tp": 0,
+    "tn": 39,
+    "fp": 0,
+    "fn": 21
+  },
+  "test_default": {
+    "accuracy": 0.8333333333333334,
+    "precision": 0.72,
+    "recall": 0.8571428571428571,
+    "f1": 0.782608695652174,
+    "log_loss": 0.5296134294556641,
+    "tp": 18,
+    "tn": 32,
+    "fp": 7,
+    "fn": 3
+  },
+  "test_tuned": {
+    "accuracy": 0.8,
+    "precision": 0.6666666666666666,
+    "recall": 0.8571428571428571,
+    "f1": 0.75,
+    "log_loss": 0.5296134294556641,
+    "tp": 18,
+    "tn": 30,
+    "fp": 9,
+    "fn": 3
+  },
+  "highest_weights": [
+    ["payment", 1.0729778172852271],
+    ["unavailable", 0.9083017053014621],
+    ["service", 0.8838153970791284],
+    ["duplicated", 0.6531348498330142],
+    ["failed", 0.651687777049568]
+  ],
+  "lowest_weights": [
+    ["delivery", -1.135469980585985],
+    ["profile", -1.0348423216341613],
+    ["status", -0.9703593746536326],
+    ["address", -0.677081807982106],
+    ["change", -0.677081807982106]
+  ]
+}
